@@ -1,1 +1,1 @@
-<p><img src="https://raw.githubusercontent.com/ita-social-projects/StreetCode/master/StreerCodeLogo.jpg" ></p>
+<a href="https://softserve.academy/"><img src="https://github.com/ita-social-projects/StreetCode/blob/master/StreetCodeLogo.jpg" title="StreetCode" alt="StreetCode"></a>
