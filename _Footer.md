@@ -1,1 +1,1 @@
-<a href="https://streetcode.com.ua/"><img src="https://github.com/ita-social-projects/StreetCode/blob/master/StreetCodeLogo.jpg" title="StreetCode" alt="StreetCode"></a>
+<a href="https://streetcode.com.ua/"><div align="center"><img src="https://github.com/ita-social-projects/StreetCode/blob/master/StreetCodeLogo.jpg" align="center" title="StreetCode" alt="StreetCode"></div></a>
