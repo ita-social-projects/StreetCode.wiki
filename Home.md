@@ -22,5 +22,6 @@
 [![@Katerix](https://avatars.githubusercontent.com/u/92515141?s=100&v=4)](https://github.com/Katerix)
 [![@Tysyatsky](https://avatars.githubusercontent.com/u/77460353?s=100&v=4)](https://github.com/Tysyatsky)
 [![@MementoMorj](https://avatars.githubusercontent.com/u/98163405?s=100&v=4)](https://github.com/MementoMorj)
+[![@Chynchenko](https://i.ibb.co/LRmbV7z/Svetlana.jpg)](https://github.com/Chynchenko)
 
 </div>
