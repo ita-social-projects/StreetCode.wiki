@@ -18,6 +18,6 @@
 ***Dev team***
 
 [![@Kotusyk](https://avatars.githubusercontent.com/u/72945528?s=100&v=4)](https://github.com/Kotusyk) 
-[![@Chynchenko](https://i.ibb.co/58LcNfh/Photo-2023-02-16-16-38-47.jpg)](https://github.com/Chynchenko) 
+[![@Chynchenko](https://avatars.githubusercontent.com/u/103998860?s=100&v=4)](https://github.com/Chynchenko) 
 
 </div>
